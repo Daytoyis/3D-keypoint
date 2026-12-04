@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent
 #训练数据集配置文件
 DEFAULT_DATASET = (
     "/mnt/sdb/lys/yolo11/datasets/"    
-    "YOLO11_3D_Pose_Full/data.yaml"
+    "YOLO11_3D_Pose_3Source/data.yaml"
     )
 DEFAULT_DEVICES = [0]
 # 训练轮数

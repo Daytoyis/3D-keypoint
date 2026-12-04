@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 Evaluate full KITTI YOLO11-Pose predictions against standalone-v4 2D labels.
-
+kitti全量2d关键点预测验证代码
 Ground-truth label convention (unchanged from v4):
   class cx cy w h x0 y0 ... x7 y7
   21 values per object; bbox and keypoints normalized to image width/height.

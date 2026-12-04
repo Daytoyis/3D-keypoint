@@ -862,7 +862,7 @@ class v8PoseLoss(v8DetectionLoss):
 
 
         # 固定的透视几何权重，用于平衡不同损失项的贡献
-        self.perspective_gain = 0.00
+        self.perspective_gain = 0.1
 
         # Keep PoseLoss26's own loss layout unchanged.
         if self.__class__ is v8PoseLoss:
